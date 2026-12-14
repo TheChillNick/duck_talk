@@ -8,6 +8,14 @@ Talk to Claude Code. Hear it talk back. Approve, interrupt, or redirect — all 
 
 The core tech: a generic voice layer that can wrap **any** black-box agent using speech models (Gemini Live to hear, streaming text-to-speech to answer) for low-latency conversations. No modifications to the agent.
 
+<!-- project-media:start -->
+<p align="center">
+  <a href="assets/media/poster.png"><img src="assets/media/preview.webp" width="640" alt="A yellow rubber duck in a headset bobs on blue ripples. Its beak opens and closes as a sound wave pulses behind it."></a>
+  <br>
+  <a href="assets/media/loop.mp4">Watch the 6-second loop</a> &nbsp;·&nbsp; <a href="assets/media/fluid.svg">Animated background (SVG)</a> &nbsp;·&nbsp; <a href="assets/media">All media</a>
+</p>
+<!-- project-media:end -->
+
 ```
              Duck Talk            Claude Code
               ┌──────┐          ╔══════════════╗

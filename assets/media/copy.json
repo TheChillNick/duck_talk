@@ -1,0 +1,18 @@
+{
+  "id": 16,
+  "name": "duck_talk",
+  "visibility": "public",
+  "archived": false,
+  "title": "Duck Talk",
+  "category": "Voice",
+  "colors": [
+    "#07132c",
+    "#28ebf0",
+    "#ffdc26",
+    "#ffffda"
+  ],
+  "en": "Talk to your coding assistant, hear its replies and interrupt to change direction.",
+  "cs": "Při programování můžete s asistentem mluvit, přerušit ho uprostřed odpovědi a změnit zadání.",
+  "alt_en": "A yellow rubber duck in a headset bobs on blue ripples. Its beak opens and closes as a sound wave pulses behind it.",
+  "alt_cs": "Žlutá gumová kachnička se sluchátky a mikrofonem se pohupuje na vodě. Otevírá a zavírá zobák a za ní pulzuje zvuková vlna."
+}
